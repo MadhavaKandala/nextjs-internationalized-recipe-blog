@@ -1,0 +1,15 @@
+{
+    "search_placeholder": "Search recipes...",
+    "category_filter": "All Categories",
+    "ingredients_heading": "Ingredients",
+    "instructions_heading": "Instructions",
+    "cooking_time": "Cooking Time",
+    "difficulty": "Difficulty",
+    "featured_recipes": "Featured Recipes",
+    "newsletter_title": "Subscribe to our Newsletter",
+    "newsletter_placeholder": "Enter your email",
+    "newsletter_submit": "Subscribe",
+    "newsletter_success": "Thank you for subscribing!",
+    "newsletter_error": "Please enter a valid email address.",
+    "social_share": "Share on Twitter"
+}

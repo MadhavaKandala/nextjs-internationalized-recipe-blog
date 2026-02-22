@@ -1,0 +1,15 @@
+{
+    "search_placeholder": "Rechercher des recettes...",
+    "category_filter": "Toutes les catégories",
+    "ingredients_heading": "Ingrédients",
+    "instructions_heading": "Instructions",
+    "cooking_time": "Temps de cuisson",
+    "difficulty": "Difficulté",
+    "featured_recipes": "Recettes à la une",
+    "newsletter_title": "Abonnez-vous à notre newsletter",
+    "newsletter_placeholder": "Entrez votre email",
+    "newsletter_submit": "S'abonner",
+    "newsletter_success": "Merci pour votre abonnement !",
+    "newsletter_error": "Veuillez entrer une adresse email valide.",
+    "social_share": "Partager sur Twitter"
+}
